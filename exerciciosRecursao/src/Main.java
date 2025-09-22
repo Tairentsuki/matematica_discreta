@@ -1,6 +1,5 @@
 public class Main {
 
-    // Função auxiliar para imprimir vetores sem usar "java.util.Arrays"
     public static void imprimirVetor(String nomeDoVetor, int[] vetor) {
         System.out.print(nomeDoVetor + ": [");
         for (int i = 0; i < vetor.length; i++) {
